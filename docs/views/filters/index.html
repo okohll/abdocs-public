@@ -41,15 +41,15 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="docs">
 		<meta property="article:published_time" content="2020-05-13T16:40:00+01:00">
-		<meta property="article:modified_time" content="2026-02-02T11:37:01+00:00">
+		<meta property="article:modified_time" content="2026-11-23T18:23:48+00:00">
 		<meta property="article:tag" content="Citizen Developer Level 1">
 		<meta property="article:tag" content="V6">
 
 	<meta itemprop="name" content="Filters">
 	<meta itemprop="description" content="Adding filters to a view">
 	<meta itemprop="datePublished" content="2020-05-13T16:40:00+01:00">
-	<meta itemprop="dateModified" content="2026-02-02T11:37:01+00:00">
-	<meta itemprop="wordCount" content="869">
+	<meta itemprop="dateModified" content="2026-11-23T18:23:48+00:00">
+	<meta itemprop="wordCount" content="817">
 	<meta itemprop="keywords" content="Citizen Developer Level 1,V6">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Filters">
@@ -166,7 +166,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -191,7 +191,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -518,8 +518,6 @@
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docstips-and-tricks-li">
     <a href="/docs/tips-and-tricks/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docstips-and-tricks"><span class="">Tips and Tricks</span></a>
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docschange-log-li">
-    <a href="/docs/change-log/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docschange-log"><span class="">Change Log</span></a>
   </li>
     </ul>
   </li>
@@ -630,12 +628,11 @@
 <p>Remember people can apply additional &lsquo;ad-hoc&rsquo; or temporary filters to a view at any time using the filter boxes at the top of the screen, so it may not be necessary to create filtered views for every eventuality.</p>
 </blockquote>
 <p>A filter can act on any field or calculation in the view, as well as on any in joined tables or views.</p>
-<p>Multiple filters act like they have AND between them, i.e. they are applied additively. If you wish to apply a filters with OR between them, or if you wish to apply a filter on the reult of the comparison of fields, then simply create the relevant <a href="/docs/views/calculations/">calculation</a>. For example, if you added two filters to a suppliers view</p>
-<p><strong>status equals approved</strong> and <strong>status equals pending</strong></p>
-<p>then you would get no records showing - a status can&rsquo;t be both one thing and another. However if you created a boolean calculation &lsquo;pending or approved&rsquo;, with definition</p>
-<p><code>{status} like 'approved' or {status} like 'pending'</code></p>
-<p>you could then add a filter on that calculation</p>
-<p><strong>pending or approved equals true</strong></p>
+<p>When there are multiple filters, you can choose whether to use &lsquo;AND&rsquo; or &lsquo;OR&rsquo; inbetween each. ORs are evaluated first, i.e.</p>
+<p><code>date &gt; today AND category = a OR category = b</code></p>
+<p>would evaluate as</p>
+<p><code>date &gt; today AND (category = a OR category = b)</code></p>
+<p>If you want something different, you can create complex logic in a calculation and filter on that.</p>
 <h2 id="adding-a-filter">Adding a filter</h2>
 <ol>
 <li>Open the view you want to edit</li>
@@ -727,7 +724,7 @@ See <a href="/docs/advanced-usage/performance-optimisation/">performance optimis
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified February 2, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/8f81bfb9b23c254e83bdb2c6e86a2699f6111af0">Filter indexes (8f81bfb)</a>
+  Last modified November 23, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/41c532931db49c6cccb7f8630d0072cb1daa3588">Global editing option tweak (41c5329)</a>
 </div>
 
 </div>

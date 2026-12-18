@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Wed, 07 Oct 2026 17:22:59 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 23 Nov 2026 18:23:48 +0000</lastBuildDate>
 		
 			<atom:link href="https://docs.agilebase.co.uk/docs/fields/field-options/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -74,7 +74,7 @@
 				<link>https://docs.agilebase.co.uk/docs/fields/field-options/referenced-field-options/</link>
 				<pubDate>Tue, 12 May 2020 16:40:00 +0100</pubDate>
 				<guid>https://docs.agilebase.co.uk/docs/fields/field-options/referenced-field-options/</guid>
-				<description>&lt;h2 id=&#34;use-as-a-filter-for-relations&#34;&gt;Use as a filter for relations&lt;/h2&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://docs.agilebase.co.uk/docs/advanced-usage/build-patterns/#custom-filtering-when-choosing-a-relation&#34;&gt;Common build patters - custom filtering when using a relation&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;prominent&#34;&gt;Prominent&lt;/h2&gt;&#xA;&lt;p&gt;Make the background of the referenced panel bright red - useful for showing warnings on screen.&lt;/p&gt;&#xA;&lt;p&gt;If the referenced field is a &lt;a href=&#34;https://docs.agilebase.co.uk/docs/workflows/advanced/workflow-buttons/&#34;&gt;workflow button&lt;/a&gt;, then it will become mandatory - it will need to be pressed on every visit to a record, if the field is &lt;a href=&#34;https://docs.agilebase.co.uk/docs/fields/field-options/common-options/#field-visibility&#34;&gt;visible&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;display-of-fields&#34;&gt;Display of fields&lt;/h2&gt;&#xA;&lt;p&gt;Controls the display style - what content should be included the output, and also the format of the output: a standard panel, or various tabular styles, often used when there&amp;rsquo;s lots of data.&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;use-as-a-filter-for-relations&#34;&gt;Use as a filter for relations&lt;/h2&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://docs.agilebase.co.uk/docs/advanced-usage/build-patterns/#custom-filtering-when-choosing-a-relation&#34;&gt;Common build patters - custom filtering when using a relation&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;prominent&#34;&gt;Prominent&lt;/h2&gt;&#xA;&lt;p&gt;Make the background of the referenced panel a bright colour - red, unless &lt;a href=&#34;https://docs.agilebase.co.uk/docs/tables/options/#flag-records-with-colour&#34;&gt;record flagging&lt;/a&gt; overrides it.&lt;/p&gt;&#xA;&lt;p&gt;This can be useful for showing warnings on screen.&lt;/p&gt;&#xA;&lt;p&gt;If the referenced field is a &lt;a href=&#34;https://docs.agilebase.co.uk/docs/workflows/advanced/workflow-buttons/&#34;&gt;workflow button&lt;/a&gt;, then it will become mandatory - it will need to be pressed on every visit to a record, if the field is &lt;a href=&#34;https://docs.agilebase.co.uk/docs/fields/field-options/common-options/#field-visibility&#34;&gt;visible&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>File Field Options</title>

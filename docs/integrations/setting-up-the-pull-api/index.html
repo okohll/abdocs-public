@@ -41,15 +41,15 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="docs">
 		<meta property="article:published_time" content="2020-05-29T12:35:00+01:00">
-		<meta property="article:modified_time" content="2026-02-06T17:21:01+00:00">
+		<meta property="article:modified_time" content="2026-11-23T18:23:48+00:00">
 		<meta property="article:tag" content="Junior Software Architect">
 		<meta property="article:tag" content="V6">
 
 	<meta itemprop="name" content="PULL API - query Agilebase from third party systems">
 	<meta itemprop="description" content="Control how third party systems read data from Agilebase">
 	<meta itemprop="datePublished" content="2020-05-29T12:35:00+01:00">
-	<meta itemprop="dateModified" content="2026-02-06T17:21:01+00:00">
-	<meta itemprop="wordCount" content="1260">
+	<meta itemprop="dateModified" content="2026-11-23T18:23:48+00:00">
+	<meta itemprop="wordCount" content="1246">
 	<meta itemprop="keywords" content="Junior Software Architect,V6">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="PULL API - query Agilebase from third party systems">
@@ -166,7 +166,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -191,7 +191,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -518,8 +518,6 @@
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docstips-and-tricks-li">
     <a href="/docs/tips-and-tricks/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docstips-and-tricks"><span class="">Tips and Tricks</span></a>
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docschange-log-li">
-    <a href="/docs/change-log/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docschange-log"><span class="">Change Log</span></a>
   </li>
     </ul>
   </li>
@@ -723,7 +721,7 @@
 <h3 id="response-codes">Response codes</h3>
 <p>When there is an error, details will be returned as described in <a href="/docs/integrations/api-response-codes/">response codes</a>.</p>
 <blockquote>
-<p>To ensure one customer&rsquo;s use doesn&rsquo;t consume an inordinate amount of resources, each customer can only process one pull API request at a time. Whilst a request is processing, any further incoming requests are held in a queue, then processed in order as the previous one finishes.
+<p>To help avoid overloads, there&rsquo;s a configurable number of API requests that can run simultaneously. Any further incoming requests are held in a queue, then processed in order as the previous one finishes.
 If at any time, a request has been held up for 60 seconds, further requests result in the 429 error and they are discarded.</p>
 <p>If this occurs, there are a number of tactics you can use to shorten individual response times or make less requests - please get in touch if you need help. Alternatively, you can upgrade to one of our &lsquo;isolated environment&rsquo; plans.</p>
 </blockquote>
@@ -802,7 +800,7 @@ If at any time, a request has been held up for 60 seconds, further requests resu
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified February 6, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/13f30f7e62a7385e469f18d249cc09c8e2c31f90">Download files from Agilebase to third parties (13f30f7)</a>
+  Last modified November 23, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/41c532931db49c6cccb7f8630d0072cb1daa3588">Global editing option tweak (41c5329)</a>
 </div>
 
 </div>

@@ -41,14 +41,14 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="docs">
 		<meta property="article:published_time" content="2020-05-29T12:35:00+01:00">
-		<meta property="article:modified_time" content="2025-07-17T08:59:46+01:00">
+		<meta property="article:modified_time" content="2026-11-23T18:23:48+00:00">
 		<meta property="article:tag" content="Junior Software Architect">
 
 	<meta itemprop="name" content="Send a Chaser email">
 	<meta itemprop="description" content="Chasers are dedicated functionality that use email to ask third parties for relevant information">
 	<meta itemprop="datePublished" content="2020-05-29T12:35:00+01:00">
-	<meta itemprop="dateModified" content="2025-07-17T08:59:46+01:00">
-	<meta itemprop="wordCount" content="1051">
+	<meta itemprop="dateModified" content="2026-11-23T18:23:48+00:00">
+	<meta itemprop="wordCount" content="1188">
 	<meta itemprop="keywords" content="Junior Software Architect">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Send a Chaser email">
@@ -165,7 +165,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -190,7 +190,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -517,8 +517,6 @@
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docstips-and-tricks-li">
     <a href="/docs/tips-and-tricks/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docstips-and-tricks"><span class="">Tips and Tricks</span></a>
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docschange-log-li">
-    <a href="/docs/change-log/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docschange-log"><span class="">Change Log</span></a>
   </li>
     </ul>
   </li>
@@ -556,10 +554,10 @@
       <ul>
         <li><a href="#including-attachments">Including attachments</a></li>
         <li><a href="#customising-with-a-logo">Customising with a logo</a></li>
+        <li><a href="#multi-step-chaser-forms">Multi-step chaser forms</a></li>
         <li><a href="#receiving-a-response">Receiving a response</a></li>
         <li><a href="#sending-thank-you-emails">Sending thank you emails</a></li>
         <li><a href="#errors">Errors</a></li>
-        <li><a href="#using-multiple-chasers-on-the-same-table">Using multiple chasers on the same table</a></li>
       </ul>
     </li>
   </ul>
@@ -680,6 +678,14 @@ The system will automatically create a form containing these fields (excluding a
 <p>That form can be customised by adding a logo at the top. To do that, a file field named <em>Logo</em> must be added to the chaser view.</p>
 <p>If the same logo is to be used for all messages, the simplest way of accomplishing this is to put the Logo file field in a table with only a single record in it.
 Then add a <a href="/docs/views/joins/types-of-join/#cross-join">cross join</a> from the chaser to that table, to allow you to add the Logo field to the view.</p>
+<h3 id="multi-step-chaser-forms">Multi-step chaser forms</h3>
+<p>As well as simple forms, you can create logic to allow multi-step questions, i.e. depending on the answer to one question, others can be shown. The logic is:</p>
+<ul>
+<li>If at least one of the chaser form fields has the &lsquo;change causes refresh&rsquo; option ticked</li>
+<li>At least one has a visibility rule, i.e. it hides or shows based on criteria</li>
+</ul>
+<p>When that&rsquo;s the case, the form is re-shown on initial submission, unless the values the form completer has filled in cause the record to be filtered out of the view. I.e. the form has been completed successfully. In that case a thank-you screen is shown.</p>
+<p>If there are no visibility views or &lsquo;change causes refresh&rsquo; fields, then the recipient always gets a thank-you screen, whether or not they have filled in valid entries. However if they haven&rsquo;t they will be re-chased in future.</p>
 <h3 id="receiving-a-response">Receiving a response</h3>
 <p>When a response is received to a chaser, as well as saving the documents / fields the chaser asked for, a comment will be logged to the first comment field in the parent table (if there is a comment field).</p>
 <p>An email will also be sent to a user notifying them of the response. The logic for who to send that notification to is:</p>
@@ -697,8 +703,6 @@ Then add a <a href="/docs/views/joins/types-of-join/#cross-join">cross join</a> 
 </ol>
 <h3 id="errors">Errors</h3>
 <p>If an email can&rsquo;t be sent because of an invalid address in the &lsquo;To&rsquo; field, then the address specified in the &lsquo;Escalate To&rsquo; field will be notified.</p>
-<h3 id="using-multiple-chasers-on-the-same-table">Using multiple chasers on the same table</h3>
-<p>[TODO]</p>
 
 	<style>
   .feedback--answer {
@@ -757,7 +761,7 @@ Then add a <a href="/docs/views/joins/types-of-join/#cross-join">cross join</a> 
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified July 17, 2025: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/5349f1b51e794d25e083cdddf9009b3128b2f269">Customising with a logo (5349f1b)</a>
+  Last modified November 23, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/41c532931db49c6cccb7f8630d0072cb1daa3588">Global editing option tweak (41c5329)</a>
 </div>
 
 </div>

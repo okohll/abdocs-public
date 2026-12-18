@@ -41,15 +41,15 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="docs">
 		<meta property="article:published_time" content="2020-04-24T16:40:00+01:00">
-		<meta property="article:modified_time" content="2025-06-21T09:56:17+01:00">
+		<meta property="article:modified_time" content="2026-11-23T18:23:48+00:00">
 		<meta property="article:tag" content="Software Architect">
 		<meta property="article:tag" content="V6">
 
 	<meta itemprop="name" content="Options">
 	<meta itemprop="description" content="Options which alter table behaviour">
 	<meta itemprop="datePublished" content="2020-04-24T16:40:00+01:00">
-	<meta itemprop="dateModified" content="2025-06-21T09:56:17+01:00">
-	<meta itemprop="wordCount" content="673">
+	<meta itemprop="dateModified" content="2026-11-23T18:23:48+00:00">
+	<meta itemprop="wordCount" content="688">
 	<meta itemprop="keywords" content="Software Architect,V6">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Options">
@@ -166,7 +166,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -191,7 +191,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.b188a149bf5950740235f9e134eafe7a.json"
+    data-offline-search-index-json-src="/offline-search-index.70e58f4f104907b6e427d74d49dec37f.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -518,8 +518,6 @@
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docstips-and-tricks-li">
     <a href="/docs/tips-and-tricks/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docstips-and-tricks"><span class="">Tips and Tricks</span></a>
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docschange-log-li">
-    <a href="/docs/change-log/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docschange-log"><span class="">Change Log</span></a>
   </li>
     </ul>
   </li>
@@ -655,7 +653,7 @@
 <h3 id="records-lockable">Records lockable</h3>
 <p>Records can be locked to prevent editing. You may like to do this based on criteria e.g. once a customer order has been sent, it should be locked against further changes.</p>
 <p>To actually lock the record, a <a href="/docs/workflows/">workflow</a> can be used.</p>
-<p>Locked records can be manually unlocked by someone with develop privileges on the table, but only one at a time.</p>
+<p>Locked records can be manually unlocked only one at a time. To unlock, a user must have &lsquo;develop&rsquo; privileges on the table, or be a member of a role which has <a href="/docs/security-and-compliance/security-features/roles/#allow-global-editing">allow global editing</a> ticked.</p>
 <h3 id="email-notifications">Email notifications</h3>
 <p>When someone adds a comment to a record, when selecting recipients, they have the option to email those recipients, as well as adding the comment to the <a href="/docs/tiles/">comment stream</a>. Ticking this table option sets the default to send emails for any comment added to this table. Users can override this on an individual comment basis and recipients can override in their notification preferences.</p>
 <h3 id="flag-records-with-colour">Flag records with colour</h3>
@@ -727,7 +725,7 @@
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified June 21, 2025: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/2cba75041777b19aa159cabcc2c58b8670b3aedb">Email integration page (2cba750)</a>
+  Last modified November 23, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/41c532931db49c6cccb7f8630d0072cb1daa3588">Global editing option tweak (41c5329)</a>
 </div>
 
 </div>
