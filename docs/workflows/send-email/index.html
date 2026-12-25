@@ -41,14 +41,14 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="docs">
 		<meta property="article:published_time" content="2020-05-29T12:35:00+01:00">
-		<meta property="article:modified_time" content="2024-06-07T18:36:12+01:00">
+		<meta property="article:modified_time" content="2026-12-25T22:28:57+00:00">
 		<meta property="article:tag" content="Junior Software Architect">
 
 	<meta itemprop="name" content="Send an email">
 	<meta itemprop="description" content="Workflows can be used to send an email">
 	<meta itemprop="datePublished" content="2020-05-29T12:35:00+01:00">
-	<meta itemprop="dateModified" content="2024-06-07T18:36:12+01:00">
-	<meta itemprop="wordCount" content="694">
+	<meta itemprop="dateModified" content="2026-12-25T22:28:57+00:00">
+	<meta itemprop="wordCount" content="754">
 	<meta itemprop="keywords" content="Junior Software Architect">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Send an email">
@@ -165,7 +165,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.69cbd5246261b9234097ed9382e95ce4.json"
+    data-offline-search-index-json-src="/offline-search-index.fc5ac0fb347737e5872ce43b59e5cddd.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -190,7 +190,7 @@
     aria-label='Search this site…'
     autocomplete="off"
     
-    data-offline-search-index-json-src="/offline-search-index.69cbd5246261b9234097ed9382e95ce4.json"
+    data-offline-search-index-json-src="/offline-search-index.fc5ac0fb347737e5872ce43b59e5cddd.json"
     data-offline-search-base-href="/"
     data-offline-search-max-results="10"
   >
@@ -555,7 +555,7 @@
     <li><a href="#step-4-fill-in-an-email-template">Step 4: fill in an email template</a>
       <ul>
         <li><a href="#including-attachments">Including attachments</a></li>
-        <li><a href="#including-record-history">Including record history</a></li>
+        <li><a href="#including-additional-information">Including additional information</a></li>
       </ul>
     </li>
     <li><a href="#rich-text-html-emails">Rich text (HTML) emails</a>
@@ -656,10 +656,19 @@
 </blockquote>
 <h3 id="including-attachments">Including attachments</h3>
 <p>If you add a file field to the view, it will be added to the outgoing email as an attachment. Note the ID field for the file field&rsquo;s parent table also needs to be present, which should happen automatically.</p>
-<h3 id="including-record-history">Including record history</h3>
+<h3 id="including-additional-information">Including additional information</h3>
 <p>To include a log of recent updates to a record (since the last notification was sent), just add the line</p>
-<p><code>ab_record_history</code></p>
+<p><code>{ab_record_history}</code></p>
 <p>to the body of the email.</p>
+<p>A link to the record will be added to the bottom of the email if</p>
+<ul>
+<li>there&rsquo;s no &lsquo;From:&rsquo; manually specified</li>
+<li>there are no attachments</li>
+</ul>
+<p>However if you want to handle the link yourself, e.g. turn it into a button or a styled link, you can include the following code:</p>
+<p><code>{ab_record_url}</code></p>
+<p>e.g. in a HTML email (see below),</p>
+<p><code>&lt;a href='{ab_record_url}</code>&gt;<button>Open item</button></a>`</p>
 <h2 id="rich-text-html-emails">Rich text (HTML) emails</h2>
 <p>HTML emails can now be sent by apps built on the Agilebase platform.
 That means that your company can send out branded, rich-text emails (with attachments) to customers, suppliers and anyone else you deal with.</p>
@@ -726,7 +735,7 @@ That means that your company can send out branded, rich-text emails (with attach
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified June 7, 2024: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/b9cb10d37445560df663d2ec053d908ef3b89507">Disable Google Analytics (b9cb10d)</a>
+  Last modified December 25, 2026: <a data-proofer-ignore href="https://github.com/okohll/abdocs/commit/9048fccc474cbfd449044311f3c14980d3898946">Include ab_record_url doc (9048fcc)</a>
 </div>
 
 </div>
